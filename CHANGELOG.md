@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2](https://github.com/krystal/traefik-plugin-cloudflare-origin/compare/v0.1.1...v0.1.2) (2026-12-23)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump golang from 1.27.3-alpine to 1.27.5-alpine ([#29](https://github.com/krystal/traefik-plugin-cloudflare-origin/issues/29)) ([b29c8bd](https://github.com/krystal/traefik-plugin-cloudflare-origin/commit/b29c8bd016e8fdc62468e2339215169643ebb570))
+* **deps:** bump the github-actions group across 1 directory with 4 updates ([#28](https://github.com/krystal/traefik-plugin-cloudflare-origin/issues/28)) ([7163372](https://github.com/krystal/traefik-plugin-cloudflare-origin/commit/71633729fbdb0f2d9fd69341817a6f7369e09c75))
+
 ## [0.1.1](https://github.com/krystal/traefik-plugin-cloudflare-origin/compare/v0.1.0...v0.1.1) (2026-10-26)
 
 
